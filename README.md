@@ -1,6 +1,8 @@
 # Reply from the Flower
 
-[영상 파일 열기](./Reply_from_the_flower.mp4)
+[![창가의 초록 캐릭터 · 영상 재생](./cover.png)](https://ungjo.github.io/Reply_from_the_flower/Reply_from_the_flower.mp4)
+
+[▶ 영상 보기](https://ungjo.github.io/Reply_from_the_flower/Reply_from_the_flower.mp4)
 
 ## 스토리
 
