@@ -2,7 +2,7 @@
 
 [![창가의 초록 캐릭터 · 영상 재생](./cover.png)](https://ungjo.github.io/Reply_from_the_flower/Reply_from_the_flower.mp4)
 
-[▶ 영상 보기](https://ungjo.github.io/Reply_from_the_flower/Reply_from_the_flower.mp4)
+[▶ 영상 보기](https://ungjo.github.io/Reply_from_the_flower/Reply_from_the_flower.mp4) · [YouTube에서 보기](https://www.youtube.com/watch?v=JPwpQqPOdDY)
 
 ## 스토리
 
